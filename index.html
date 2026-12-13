@@ -1,0 +1,894 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>语文书漏洞 · 初中语文课文分站总目录</title>
+<meta name="description" content="统编版初中语文六册教材课文分站总目录，按册次、单元、课次筛选，逐课收录可交互的课文解读站点。">
+<meta name="theme-color" content="#f5f1e7">
+<link rel="preconnect" href="https://cdn.jsdelivr.net" crossorigin>
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/newsreader@5.2.10/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/noto-serif-sc@5.2.10/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/manrope@5.2.8/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/noto-sans-sc@5.2.10/index.css">
+<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/@fontsource-variable/jetbrains-mono@5.2.8/index.css">
+<style>
+:root{
+  --paper:#f5f1e7;
+  --surface:#fffdf6;
+  --surface-2:#efe9db;
+  --ink:#221e18;
+  --ink-2:#4a443a;
+  --muted:#8b8274;
+  --line:#e2dbc9;
+  --line-strong:#cdc2a9;
+  --accent:#b03a2b;
+  --accent-ink:#8d2b1f;
+  --accent-soft:#f6e4dd;
+  --ok:#3f6b4b;
+  --font-display:"Newsreader Variable","Noto Serif SC Variable","Songti SC",STSong,serif;
+  --font-body:"Manrope Variable","Noto Sans SC Variable","PingFang SC","Microsoft YaHei",sans-serif;
+  --font-mono:"JetBrains Mono Variable","SFMono-Regular",Menlo,Consolas,monospace;
+  --r-sm:6px;
+  --r-md:10px;
+  --r-lg:16px;
+  --shadow:0 1px 0 rgba(34,30,24,.04),0 12px 30px -22px rgba(34,30,24,.5);
+  --w:1160px;
+}
+*{box-sizing:border-box}
+html{-webkit-text-size-adjust:100%}
+body{
+  margin:0;background:var(--paper);color:var(--ink);
+  font-family:var(--font-body);font-size:15px;line-height:1.65;
+  font-synthesis:none;line-break:strict;overflow-wrap:break-word;
+  text-rendering:optimizeLegibility;
+}
+body::before{
+  content:"";position:fixed;inset:0;pointer-events:none;z-index:0;
+  background-image:radial-gradient(rgba(34,30,24,.045) 1px,transparent 1px);
+  background-size:22px 22px;opacity:.5;
+}
+.page{position:relative;z-index:1}
+a{color:inherit}
+h1,h2,h3{margin:0;text-wrap:balance;font-weight:600}
+p{margin:0;text-wrap:pretty}
+.num{font-variant-numeric:tabular-nums;font-feature-settings:"tnum" 1}
+
+/* ---------- nav ---------- */
+.topnav{position:sticky;top:0;z-index:20;background:rgba(245,241,231,.92);backdrop-filter:blur(8px);border-bottom:1px solid var(--line-strong)}
+.topnav-in{max-width:var(--w);margin:0 auto;padding:12px 24px;display:flex;align-items:center;gap:18px}
+.brand{display:flex;align-items:baseline;gap:10px;text-decoration:none}
+.brand-mark{font-family:var(--font-display);font-size:20px;font-weight:600;letter-spacing:.02em}
+.brand-seal{
+  display:inline-flex;align-items:center;justify-content:center;width:26px;height:26px;border-radius:5px;
+  background:var(--accent);color:#fff;font-family:var(--font-display);font-size:14px;line-height:1;letter-spacing:0;
+  transform:translateY(1px)
+}
+.nav-spacer{flex:1}
+.nav-links{display:flex;align-items:center;gap:6px}
+.nav-links a,.nav-links button{
+  font-size:13px;color:var(--ink-2);text-decoration:none;padding:6px 10px;border-radius:999px;border:1px solid transparent;
+  background:none;font-family:inherit;cursor:pointer
+}
+.nav-links a:hover,.nav-links button:hover{border-color:var(--line-strong);background:var(--surface)}
+.nav-stat{font-size:12px;color:var(--muted);font-family:var(--font-mono);letter-spacing:.02em}
+
+/* ---------- hero ---------- */
+.hero{max-width:var(--w);margin:0 auto;padding:44px 24px 10px}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1.35fr) minmax(0,1fr);gap:44px;align-items:start}
+.eyebrow{
+  font-family:var(--font-mono);font-size:11px;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);
+  display:flex;align-items:center;gap:8px;margin-bottom:16px
+}
+.eyebrow::after{content:"";flex:1;height:1px;background:var(--line-strong)}
+h1{font-family:var(--font-display);font-size:clamp(38px,5.4vw,62px);line-height:1.04;letter-spacing:-.01em;font-weight:600}
+h1 em{font-style:normal;color:var(--accent)}
+.lead{margin-top:16px;max-width:34em;color:var(--ink-2);font-size:16px;line-height:1.75}
+.hero-actions{margin-top:24px;display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+
+/* search */
+.search{position:relative;display:flex;align-items:center;flex:1;min-width:240px;max-width:420px}
+.search svg{position:absolute;left:13px;width:16px;height:16px;color:var(--muted);pointer-events:none}
+.search input{
+  width:100%;height:44px;padding:0 54px 0 38px;border:1px solid var(--line-strong);border-radius:var(--r-md);
+  background:var(--surface);color:var(--ink);font-family:inherit;font-size:14px;outline:none;transition:.16s
+}
+.search input::placeholder{color:#a89e8e}
+.search input:focus{border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.search kbd{
+  position:absolute;right:10px;font-family:var(--font-mono);font-size:11px;color:var(--muted);
+  border:1px solid var(--line-strong);border-radius:4px;padding:2px 6px;background:var(--paper)
+}
+
+/* progress card */
+.progress{
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r-lg);
+  padding:22px 22px 18px;box-shadow:var(--shadow)
+}
+.progress-head{display:flex;align-items:baseline;justify-content:space-between;gap:12px}
+.progress-label{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted)}
+.progress-num{font-family:var(--font-display);font-size:40px;line-height:1;letter-spacing:-.02em}
+.progress-num small{font-size:16px;color:var(--muted);font-family:var(--font-body);margin-left:4px}
+.progress-bars{margin-top:18px;display:grid;gap:9px}
+.pbar{display:grid;grid-template-columns:38px 1fr 42px;align-items:center;gap:10px;font-size:12px;color:var(--ink-2)}
+.pbar-track{height:5px;border-radius:999px;background:var(--surface-2);overflow:hidden}
+.pbar-fill{height:100%;border-radius:999px;background:var(--accent);min-width:3px;transition:width .3s}
+.pbar-count{font-family:var(--font-mono);font-size:11px;color:var(--muted);text-align:right}
+.progress-foot{margin-top:14px;padding-top:12px;border-top:1px dashed var(--line-strong);font-size:12px;color:var(--muted);line-height:1.6}
+
+/* ---------- filters ---------- */
+.filters{max-width:var(--w);margin:26px auto 0;padding:0 24px}
+.filter-bar{
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px 14px;padding:12px 14px;
+  background:var(--surface);border:1px solid var(--line-strong);border-radius:var(--r-md)
+}
+.fgroup{display:flex;align-items:center;gap:6px;flex-wrap:wrap}
+.flabel{font-family:var(--font-mono);font-size:10.5px;letter-spacing:.12em;text-transform:uppercase;color:var(--muted);margin-right:2px}
+.chip{
+  font-family:inherit;font-size:13px;line-height:1;padding:8px 12px;border-radius:999px;cursor:pointer;
+  border:1px solid var(--line-strong);background:var(--surface);color:var(--ink-2);transition:.14s;white-space:nowrap
+}
+.chip:hover{border-color:var(--ink-2);color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--accent);border-color:var(--accent);color:#fff}
+.chip .c{font-family:var(--font-mono);font-size:10.5px;opacity:.62;margin-left:5px}
+.sep{width:1px;height:22px;background:var(--line-strong)}
+.selwrap{position:relative;display:inline-flex;align-items:center}
+.selwrap svg{position:absolute;right:9px;width:12px;height:12px;color:var(--muted);pointer-events:none}
+select{
+  appearance:none;font-family:inherit;font-size:13px;color:var(--ink);background:var(--surface);
+  border:1px solid var(--line-strong);border-radius:8px;padding:8px 30px 8px 11px;cursor:pointer;max-width:230px
+}
+select:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft)}
+.reset{margin-left:auto;font-size:12.5px;color:var(--muted);background:none;border:none;cursor:pointer;font-family:inherit;text-decoration:underline;text-underline-offset:3px}
+.reset:hover{color:var(--accent)}
+
+/* ---------- results ---------- */
+.results{max-width:var(--w);margin:0 auto;padding:0 24px 80px}
+.result-meta{
+  display:flex;flex-wrap:wrap;align-items:center;gap:10px;padding:20px 0 6px;
+  font-size:12.5px;color:var(--muted);font-family:var(--font-mono);letter-spacing:.02em
+}
+.result-meta strong{color:var(--ink);font-weight:600}
+.book-block{margin-top:26px}
+.book-head{
+  display:flex;align-items:flex-end;gap:14px;padding-bottom:10px;border-bottom:2px solid var(--ink);flex-wrap:wrap
+}
+.book-tag{font-family:var(--font-display);font-size:26px;line-height:1;letter-spacing:.01em}
+.book-name{font-size:13px;color:var(--ink-2)}
+.book-meta{margin-left:auto;font-family:var(--font-mono);font-size:11px;color:var(--muted);letter-spacing:.04em}
+.unit{margin-top:18px}
+.unit-head{display:flex;align-items:center;gap:10px;padding:8px 0;flex-wrap:wrap}
+.unit-no{font-family:var(--font-mono);font-size:11px;letter-spacing:.14em;color:var(--accent);text-transform:uppercase}
+.unit-rule{flex:1;height:1px;background:var(--line-strong);min-width:20px}
+.unit-tag{font-size:11px;color:var(--muted);border:1px solid var(--line-strong);border-radius:999px;padding:2px 8px;background:var(--surface-2)}
+
+.lesson{
+  display:grid;grid-template-columns:44px minmax(0,1fr) auto auto;gap:14px;align-items:center;
+  padding:13px 10px 13px 8px;border-bottom:1px solid var(--line);position:relative;transition:background .14s
+}
+.lesson:hover{background:var(--surface)}
+.lesson-live::before{content:"";position:absolute;left:0;top:10px;bottom:10px;width:2px;background:var(--accent);border-radius:2px}
+.lesson-no{
+  display:inline-flex;align-items:center;justify-content:center;height:30px;min-width:30px;padding:0 6px;
+  font-family:var(--font-mono);font-size:12.5px;color:var(--ink-2);background:var(--surface-2);
+  border:1px solid var(--line-strong);border-radius:5px
+}
+.lesson-live .lesson-no{background:var(--accent-soft);border-color:#e6c2b7;color:var(--accent-ink)}
+.lesson-title{font-size:15.5px;font-weight:600;line-height:1.45;font-family:var(--font-display);letter-spacing:.01em}
+.muted{color:var(--muted)}
+.lesson-main{min-width:0}
+.lesson-sub{margin-top:3px;font-size:12.5px;color:var(--muted);line-height:1.55}
+.lesson-sub .au{color:var(--ink-2)}
+.lesson-sub .dot{margin:0 6px;opacity:.5}
+.tags{display:flex;gap:6px;flex-wrap:wrap;justify-content:flex-end}
+.tag{font-size:11px;line-height:1;padding:4px 8px;border-radius:4px;border:1px solid var(--line-strong);color:var(--muted);background:var(--surface);white-space:nowrap}
+.tag-self{color:#6b5a2f;background:#f6efdc;border-color:#e3d6b3}
+.lesson-act{justify-self:end}
+.go{
+  display:inline-flex;align-items:center;gap:5px;font-size:12.5px;text-decoration:none;color:#fff;background:var(--accent);
+  padding:7px 12px;border-radius:7px;white-space:nowrap;transition:.14s
+}
+.go:hover{background:var(--accent-ink);transform:translateY(-1px)}
+.go svg{width:12px;height:12px}
+.off{font-size:12px;color:var(--muted);font-family:var(--font-mono);letter-spacing:.03em;padding:7px 2px;white-space:nowrap}
+
+.empty{
+  text-align:center;padding:64px 20px;border:1px dashed var(--line-strong);border-radius:var(--r-lg);background:var(--surface);margin-top:28px
+}
+.empty h3{font-family:var(--font-display);font-size:22px;margin-bottom:8px}
+.empty p{color:var(--muted);font-size:13.5px}
+.empty button{
+  margin-top:18px;font-family:inherit;font-size:13px;padding:9px 16px;border-radius:8px;cursor:pointer;
+  border:1px solid var(--accent);background:var(--accent);color:#fff
+}
+
+/* ---------- footer ---------- */
+.pagefoot{border-top:1px solid var(--line-strong);background:var(--surface-2)}
+.pagefoot-in{max-width:var(--w);margin:0 auto;padding:34px 24px 46px;display:grid;grid-template-columns:1.3fr 1fr 1fr;gap:32px}
+.pagefoot h4{margin:0 0 10px;font-family:var(--font-mono);font-size:10.5px;letter-spacing:.14em;text-transform:uppercase;color:var(--muted);font-weight:500}
+.pagefoot p,.pagefoot li{font-size:12.5px;color:var(--ink-2);line-height:1.8}
+.pagefoot ul{margin:0;padding-left:16px}
+.pagefoot code{font-family:var(--font-mono);font-size:11.5px;background:var(--paper);border:1px solid var(--line-strong);border-radius:4px;padding:1px 5px}
+.foot-note{grid-column:1/-1;border-top:1px solid var(--line);padding-top:14px;font-size:11.5px;color:var(--muted)}
+
+/* ---------- responsive ---------- */
+@media (max-width:900px){
+  .hero-grid{grid-template-columns:1fr;gap:28px}
+  .progress{max-width:460px}
+  .pagefoot-in{grid-template-columns:1fr 1fr}
+}
+@media (max-width:680px){
+  .topnav-in{padding:10px 16px;gap:10px}
+  .nav-links a,.nav-links button{padding:6px 8px;font-size:12px}
+  .nav-stat{display:none}
+  .hero{padding:30px 16px 6px}
+  .lead{font-size:14.5px}
+  .filters,.results{padding-left:16px;padding-right:16px}
+  .filter-bar{padding:10px}
+  .sep{display:none}
+  .reset{margin-left:0}
+  .lesson{grid-template-columns:38px minmax(0,1fr);grid-template-areas:"no main" "act act";gap:8px 10px;padding:12px 6px}
+  .lesson-no{grid-area:no}
+  .lesson-main{grid-area:main}
+  .tags{grid-area:act;justify-content:flex-start;padding-left:48px}
+  .lesson-act{grid-area:act;justify-self:end;align-self:start}
+  .go,.off{font-size:11.5px;padding:6px 9px}
+  .pagefoot-in{grid-template-columns:1fr;gap:22px;padding:28px 16px 40px}
+  .book-tag{font-size:22px}
+}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
+
+</style>
+</head>
+<body>
+<div class="page">
+
+  <!-- ===== 顶栏 ===== -->
+  <header class="topnav">
+    <div class="topnav-in">
+      <a class="brand" href="#top">
+        <span class="brand-mark">语文书漏洞</span>
+        <span class="brand-seal">初中六册 · 课文分站</span>
+      </a>
+      <span class="nav-spacer"></span>
+      <span class="nav-stat">收录 <b id="statTotal">—</b> 课 · 已上线 <b id="statLive">—</b></span>
+      <nav class="nav-links">
+        <a href="#catalog">课文目录</a>
+        <a href="#about">关于本站</a>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ===== 英雄区 ===== -->
+  <section class="hero" id="top">
+    <div class="hero-grid">
+      <div>
+        <div class="eyebrow">统编版 · 2024 年审定教材</div>
+        <h1>把每一篇课文<br>做成一个可以走进去的网站</h1>
+        <p class="lead">
+          这是「语文书漏洞」的总站。六册教材、全部课文按册次 / 单元 / 课次排成一张可检索的地图：
+          点开某一课，进入单独的分站，看逐段批注、结构拆解、写作手法与考点漏洞。
+        </p>
+        <div class="hero-actions">
+          <label class="search">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="7"/><path d="m20 20-3.5-3.5"/></svg>
+            <input id="searchInput" type="search" placeholder="搜索课文、作者，如「鲁迅」「背影」" autocomplete="off" aria-label="搜索课文或作者">
+            <kbd>/</kbd>
+          </label>
+        </div>
+      </div>
+
+      <aside class="progress" aria-label="分站建设进度">
+        <div class="progress-head">
+          <span class="progress-label">分站接入进度</span>
+          <span class="progress-num" id="progressNum">—</span>
+        </div>
+        <div class="progress-bars" id="progressBars"></div>
+        <p class="progress-foot" id="progressFoot"></p>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ===== 筛选器 ===== -->
+  <section class="filters" id="catalog">
+    <div class="filter-bar">
+      <div class="fgroup" id="bookChips" role="group" aria-label="按册次筛选">
+        <span class="flabel">册次</span>
+      </div>
+      <span class="sep"></span>
+      <div class="fgroup">
+        <span class="flabel">单元</span>
+        <label class="selwrap">
+          <select id="unitSel" aria-label="按单元筛选"></select>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+        </label>
+      </div>
+      <div class="fgroup">
+        <span class="flabel">课次</span>
+        <label class="selwrap">
+          <select id="lessonSel" aria-label="按课次定位"></select>
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="m6 9 6 6 6-6"/></svg>
+        </label>
+      </div>
+      <span class="sep"></span>
+      <div class="fgroup" id="statusGrp" role="group" aria-label="按状态筛选">
+        <span class="flabel">状态</span>
+        <button type="button" class="chip" data-status="all" aria-pressed="true">全部</button>
+        <button type="button" class="chip" data-status="live" aria-pressed="false">已上线</button>
+        <button type="button" class="chip" data-status="pending" aria-pressed="false">待建</button>
+      </div>
+      <button type="button" class="reset" id="resetAll">清空筛选</button>
+    </div>
+  </section>
+
+  <!-- ===== 结果 ===== -->
+  <main class="results">
+    <p class="result-meta" id="resultMeta"></p>
+    <div id="resultList"></div>
+  </main>
+
+  <!-- ===== 页脚 ===== -->
+  <footer class="pagefoot" id="about">
+    <div class="pagefoot-in">
+      <div>
+        <h4>关于这个站</h4>
+        <p>
+          「语文书漏洞」是一个非官方的个人学习项目。总站只负责编排目录与筛选；
+          每一课的具体内容都放在独立分站里，便于单篇维护、独立迭代。
+        </p>
+      </div>
+      <div>
+        <h4>分站接入方式</h4>
+        <ul>
+          <li>目录约定：<code>sites/7a-01/index.html</code></li>
+          <li>快速上线：在 <code>data.js</code> 的 <code>published</code> 数组里加入课文 id，如 <code>"7a-01"</code></li>
+          <li>自定义路径：在 <code>sites</code> 对象里写完整链接</li>
+        </ul>
+      </div>
+      <div>
+        <h4>快捷跳转</h4>
+        <ul id="jumpList">
+          <li><a href="#catalog" data-jump="7a">七年级上册</a></li>
+          <li><a href="#catalog" data-jump="7b">七年级下册</a></li>
+          <li><a href="#catalog" data-jump="8a">八年级上册</a></li>
+          <li><a href="#catalog" data-jump="8b">八年级下册</a></li>
+          <li><a href="#catalog" data-jump="9a">九年级上册</a></li>
+          <li><a href="#catalog" data-jump="9b">九年级下册</a></li>
+        </ul>
+      </div>
+      <p class="foot-note">
+        课文目录依据统编版（2024 年审定）初中语文教材整理，仅供学习参考；教材如有修订，以正式出版本为准。
+        站内解读为个人理解，非官方教辅材料。
+      </p>
+    </div>
+  </footer>
+</div>
+
+<script>
+/* ===================================================================
+   语文书漏洞 · 课文站点总目录数据
+   目录依据：统编版（2024 年审定）初中语文教材
+   数据结构：[课次, 课题, 作者, 篇目备注, 是否自读(0/1)]
+   九下为 2027 春季启用的新版本（第六单元为《智取生辰纲》等）
+   =================================================================== */
+window.YW = {
+  /* 已上线的课文站点，填课文 id 即可；id 规则：册次-课次两位，如 "7a-01" */
+  published: [],
+
+  /* 自定义分站链接（优先于 published 的默认路径）。例如：
+     "7a-01": "./sites/7a-01/index.html"  */
+  sites: {},
+
+  books: [
+    { id: '7a', label: '七上', name: '七年级上册', units: [
+      { n: 1, tag: '', lessons: [
+        [1, '春', '朱自清', '', 0],
+        [2, '济南的冬天', '老舍', '', 0],
+        [3, '雨的四季', '刘湛秋', '', 1],
+        [4, '古代诗歌四首', '曹操 · 王湾 · 李白 · 马致远', '观沧海 / 次北固山下 / 闻王昌龄左迁龙标遥有此寄 / 天净沙·秋思', 0]
+      ]},
+      { n: 2, tag: '', lessons: [
+        [5, '秋天的怀念', '史铁生', '', 0],
+        [6, '散步', '莫怀戚', '', 0],
+        [7, '散文诗二首', '泰戈尔 · 冰心', '金色花 / 荷叶·母亲', 1],
+        [8, '《世说新语》二则', '刘义庆', '咏雪 / 陈太丘与友期行', 0]
+      ]},
+      { n: 3, tag: '', lessons: [
+        [9, '从百草园到三味书屋', '鲁迅', '', 0],
+        [10, '往事依依', '于漪', '', 0],
+        [11, '再塑生命的人', '海伦·凯勒', '', 1],
+        [12, '《论语》十二章', '孔子及其弟子', '', 0]
+      ]},
+      { n: 4, tag: '', lessons: [
+        [13, '纪念白求恩', '毛泽东', '', 0],
+        [14, '回忆我的母亲', '朱德', '', 0],
+        [15, '梅岭三章', '陈毅', '', 1],
+        [16, '诫子书', '诸葛亮', '', 0]
+      ]},
+      { n: 5, tag: '活动·探究', lessons: [
+        [17, '猫', '郑振铎', '', 0],
+        [18, '我的白鸽', '陈忠实', '', 0],
+        [19, '大雁归来', '利奥波德', '', 0],
+        [20, '狼', '蒲松龄', '', 0]
+      ]},
+      { n: 6, tag: '', lessons: [
+        [21, '小圣施威降大圣', '吴承恩', '', 0],
+        [22, '皇帝的新装', '安徒生', '', 0],
+        [23, '女娲造人', '袁珂', '', 1],
+        [24, '寓言四则', '《伊索寓言》 · 《吕氏春秋》 · 《列子》', '赫耳墨斯和雕像者 / 蚊子和狮子 / 穿井得一人 / 杞人忧天', 0]
+      ]}
+    ]},
+
+    { id: '7b', label: '七下', name: '七年级下册', units: [
+      { n: 1, tag: '', lessons: [
+        [1, '邓稼先', '杨振宁', '', 0],
+        [2, '说和做——记闻一多先生言行片段', '臧克家', '', 0],
+        [3, '列夫·托尔斯泰', '茨威格', '', 1],
+        [4, '孙权劝学', '《资治通鉴》', '', 0]
+      ]},
+      { n: 2, tag: '', lessons: [
+        [5, '黄河颂', '光未然', '', 0],
+        [6, '老山界', '陆定一', '', 0],
+        [7, '谁是最可爱的人', '魏巍', '', 0],
+        [8, '土地的誓言', '端木蕻良', '', 1],
+        [9, '木兰诗', '北朝民歌', '', 0]
+      ]},
+      { n: 3, tag: '', lessons: [
+        [10, '阿长与《山海经》', '鲁迅', '', 0],
+        [11, '山地回忆', '孙犁', '', 0],
+        [12, '台阶', '李森祥', '', 1],
+        [13, '卖油翁', '欧阳修', '', 0]
+      ]},
+      { n: 4, tag: '', lessons: [
+        [14, '驿路梨花', '彭荆风', '', 0],
+        [15, '青春之光', '祝红蕾', '', 0],
+        [16, '有为有不为', '季羡林', '', 1],
+        [17, '短文两篇', '刘禹锡 · 周敦颐', '陋室铭 / 爱莲说', 0]
+      ]},
+      { n: 5, tag: '', lessons: [
+        [18, '井冈翠竹', '袁鹰', '', 0],
+        [19, '紫藤萝瀑布', '宗璞', '', 0],
+        [20, '外国诗二首', '普希金 · 弗罗斯特', '假如生活欺骗了你 / 未选择的路', 1],
+        [21, '古代诗歌五首', '陈子昂 · 杜甫 · 王安石 · 陆游 · 龚自珍', '登幽州台歌 / 望岳 / 登飞来峰 / 游山西村 / 己亥杂诗（其五）', 0]
+      ]},
+      { n: 6, tag: '活动·探究', lessons: [
+        [22, '太空一日', '杨利伟', '', 0],
+        [23, '“蛟龙”探海', '许晨', '', 0],
+        [24, '带上她的眼睛', '刘慈欣', '', 0],
+        [25, '活板', '沈括', '', 0]
+      ]}
+    ]},
+
+    { id: '8a', label: '八上', name: '八年级上册', units: [
+      { n: 1, tag: '活动·探究 · 新闻', lessons: [
+        [1, '消息二则', '毛泽东', '我三十万大军胜利南渡长江 / 人民解放军百万大军横渡长江', 0],
+        [2, '中国人首次进入自己的空间站', '余建斌 吴月辉 刘诗瑶', '', 0],
+        [3, '首届诺贝尔奖颁发', '', '', 0],
+        [4, '“飞天”凌空——跳水姑娘吕伟夺魁记', '夏浩然 樊云芳', '', 0],
+        [5, '一着惊海天——目击我国航母舰载战斗机首架次成功着舰', '蔡年迟 蒲海洋', '', 0],
+        [6, '国行公祭，为佑世界和平', '钟声', '', 0]
+      ]},
+      { n: 2, tag: '', lessons: [
+        [7, '藤野先生', '鲁迅', '', 0],
+        [8, '回忆鲁迅先生（节选）', '萧红', '', 0],
+        [9, '天上有颗“南仁东星”', '王宏甲', '', 1],
+        [10, '美丽的颜色', '艾芙·居里', '', 1]
+      ]},
+      { n: 3, tag: '', lessons: [
+        [11, '三峡', '郦道元', '', 0],
+        [12, '短文二篇', '陶弘景 · 苏轼', '答谢中书书 / 记承天寺夜游', 0],
+        [13, '与朱元思书', '吴均', '', 1],
+        [14, '唐诗五首', '王绩 · 崔颢 · 王维 · 李白 · 白居易', '野望 / 黄鹤楼 / 使至塞上 / 渡荆门送别 / 钱塘湖春行', 0]
+      ]},
+      { n: 4, tag: '', lessons: [
+        [15, '背影', '朱自清', '', 0],
+        [16, '白杨礼赞', '茅盾', '', 0],
+        [17, '散文二篇', '严文井 · 罗素', '永久的生命 / 我为什么而活着', 1],
+        [18, '昆明的雨', '汪曾祺', '', 1]
+      ]},
+      { n: 5, tag: '', lessons: [
+        [19, '中国石拱桥', '茅以昇', '', 0],
+        [20, '苏州园林', '叶圣陶', '', 0],
+        [21, '人民英雄永垂不朽——瞻仰首都人民英雄纪念碑', '周定舫', '', 1],
+        [22, '梦回繁华', '毛宁', '', 1]
+      ]},
+      { n: 6, tag: '', lessons: [
+        [23, '《孟子》三章', '孟子', '得道多助，失道寡助 / 富贵不能淫 / 生于忧患，死于安乐', 0],
+        [24, '愚公移山', '《列子》', '', 0],
+        [25, '周亚夫军细柳', '司马迁', '', 1],
+        [26, '诗词五首', '陶渊明 · 杜甫 · 李贺 · 杜牧 · 李清照', '饮酒（其五）/ 春望 / 雁门太守行 / 赤壁 / 渔家傲（天接云涛连晓雾）', 0]
+      ]}
+    ]},
+
+    { id: '8b', label: '八下', name: '八年级下册', units: [
+      { n: 1, tag: '', lessons: [
+        [1, '社戏', '鲁迅', '', 0],
+        [2, '回延安', '贺敬之', '', 0],
+        [3, '安塞腰鼓', '刘成章', '', 1],
+        [4, '灯笼', '吴伯箫', '', 1]
+      ]},
+      { n: 2, tag: '', lessons: [
+        [5, '大自然的语言', '竺可桢 宛敏渭', '', 0],
+        [6, '阿西莫夫短文两篇', '阿西莫夫', '恐龙无处不有 / 被压扁的沙子', 0],
+        [7, '月亮是从哪里来的', '卞毓麟', '', 1],
+        [8, '时间的脚印', '陶世龙', '', 1]
+      ]},
+      { n: 3, tag: '', lessons: [
+        [9, '桃花源记', '陶渊明', '', 0],
+        [10, '小石潭记', '柳宗元', '', 0],
+        [11, '核舟记', '魏学洢', '', 1],
+        [12, '《诗经》二首', '《诗经》', '关雎 / 蒹葭', 0]
+      ]},
+      { n: 4, tag: '活动·探究 · 演讲', lessons: [
+        [13, '最后一次讲演', '闻一多', '', 0],
+        [14, '敬业与乐业', '梁启超', '', 0],
+        [15, '应有格物致知精神', '丁肇中', '', 0],
+        [16, '我一生中的重要抉择', '王选', '', 0]
+      ]},
+      { n: 5, tag: '', lessons: [
+        [17, '壶口瀑布', '梁衡', '', 0],
+        [18, '在长江源头各拉丹冬', '马丽华', '', 0],
+        [19, '登勃朗峰', '马克·吐温', '', 1],
+        [20, '一滴水经过丽江', '阿来', '', 1]
+      ]},
+      { n: 6, tag: '', lessons: [
+        [21, '《庄子》二则', '庄子', '北冥有鱼 / 庄子与惠子游于濠梁之上', 0],
+        [22, '《礼记》二则', '《礼记》', '虽有嘉肴 / 大道之行也', 0],
+        [23, '马说', '韩愈', '', 1],
+        [24, '唐诗三首', '杜甫 · 白居易', '石壕吏 / 茅屋为秋风所破歌 / 卖炭翁', 0]
+      ]}
+    ]},
+
+    { id: '9a', label: '九上', name: '九年级上册', units: [
+      { n: 1, tag: '活动·探究 · 诗歌', lessons: [
+        [1, '沁园春·雪', '毛泽东', '', 0],
+        [2, '周总理，你在哪里', '柯岩', '', 0],
+        [3, '我爱这土地', '艾青', '', 0],
+        [4, '乡愁', '余光中', '', 0],
+        [5, '你是人间的四月天——一句爱的赞颂', '林徽因', '', 0],
+        [6, '我看', '穆旦', '', 0]
+      ]},
+      { n: 2, tag: '', lessons: [
+        [7, '想和做', '胡绳', '', 0],
+        [8, '怀疑与学问', '顾颉刚', '', 0],
+        [9, '就英法联军远征中国致巴特勒上尉的信', '雨果', '', 1],
+        [10, '精神的三间小屋', '毕淑敏', '', 1]
+      ]},
+      { n: 3, tag: '', lessons: [
+        [11, '岳阳楼记', '范仲淹', '', 0],
+        [12, '醉翁亭记', '欧阳修', '', 0],
+        [13, '湖心亭看雪', '张岱', '', 1],
+        [14, '诗词三首', '李白 · 刘禹锡 · 苏轼', '行路难（其一）/ 酬乐天扬州初逢席上见赠 / 水调歌头（明月几时有）', 0]
+      ]},
+      { n: 4, tag: '', lessons: [
+        [15, '故乡', '鲁迅', '', 0],
+        [16, '我的叔叔于勒', '莫泊桑', '', 0],
+        [17, '孤独之旅', '曹文轩', '', 1],
+        [18, '蒲柳人家（节选）', '刘绍棠', '', 1]
+      ]},
+      { n: 5, tag: '', lessons: [
+        [19, '培养德智体美劳全面发展的社会主义建设者和接班人', '习近平', '', 0],
+        [20, '中国人失掉自信力了吗', '鲁迅', '', 0],
+        [21, '谈骨气', '吴晗', '', 1],
+        [22, '创造宣言', '陶行知', '', 1]
+      ]},
+      { n: 6, tag: '', lessons: [
+        [23, '曹刿论战', '《左传》', '', 0],
+        [24, '邹忌讽齐王纳谏', '《战国策》', '', 1],
+        [25, '陈涉世家', '司马迁', '', 1],
+        [26, '出师表', '诸葛亮', '', 0],
+        [27, '诗词曲五首', '《乐府诗集》 · 岑参 · 辛弃疾 · 文天祥 · 张养浩', '十五从军征 / 白雪歌送武判官归京 / 南乡子·登京口北固亭有怀 / 过零丁洋 / 山坡羊·潼关怀古', 0]
+      ]}
+    ]},
+
+    { id: '9b', label: '九下', name: '九年级下册', units: [
+      { n: 1, tag: '', lessons: [
+        [1, '祖国啊，我亲爱的祖国', '舒婷', '', 0],
+        [2, '啊，我们踯躅于黑暗的丛林里！', '殷夫', '', 1],
+        [3, '短诗五首', '沈尹默 · 戴望舒 · 卞之琳 · 芦荻 · 聂鲁达', '月夜 / 萧红墓畔口占 / 断章 / 风雨吟 / 统一', 1],
+        [4, '海燕', '高尔基', '', 0]
+      ]},
+      { n: 2, tag: '', lessons: [
+        [5, '孔乙己', '鲁迅', '', 0],
+        [6, '变色龙', '契诃夫', '', 0],
+        [7, '我是青年', '巴金', '节选自《家》', 1],
+        [8, '溜索', '阿城', '', 1]
+      ]},
+      { n: 3, tag: '', lessons: [
+        [9, '鱼我所欲也', '《孟子》', '', 0],
+        [10, '唐雎不辱使命', '《战国策》', '', 1],
+        [11, '送东阳马生序', '宋濂', '', 0],
+        [12, '词四首', '范仲淹 · 苏轼 · 辛弃疾 · 秋瑾', '渔家傲·秋思 / 江城子·密州出猎 / 破阵子·为陈同甫赋壮词以寄之 / 满江红（小住京华）', 0]
+      ]},
+      { n: 4, tag: '', lessons: [
+        [13, '短文两篇', '培根 · 马南邨', '谈读书 / 不求甚解', 0],
+        [14, '山水画的意境', '李可染', '', 0],
+        [15, '无言之美', '朱光潜', '', 1],
+        [16, '驱遣我们的想象', '叶圣陶', '', 1]
+      ]},
+      { n: 5, tag: '活动·探究 · 戏剧', lessons: [
+        [17, '屈原（节选）', '郭沫若', '', 0],
+        [18, '天下第一楼（节选）', '何冀平', '', 0],
+        [19, '枣儿', '孙鸿', '', 0]
+      ]},
+      { n: 6, tag: '', lessons: [
+        [20, '智取生辰纲', '施耐庵', '', 0],
+        [21, '范进中举', '吴敬梓', '', 0],
+        [22, '刘姥姥进大观园', '曹雪芹', '', 1],
+        [23, '三顾茅庐', '罗贯中', '', 1]
+      ]}
+    ]}
+  ]
+};
+
+</script>
+<script>
+(function () {
+  'use strict';
+
+  var DATA = window.YW || { books: [], sites: {} };
+  var SITES = DATA.sites || {};
+  var PUBLISHED = DATA.published || [];
+
+  /* 拍平：册 → 单元 → 课 */
+  var lessons = [];
+  DATA.books.forEach(function (book) {
+    book.units.forEach(function (unit) {
+      unit.lessons.forEach(function (l) {
+        var no2 = String(l[0]).padStart(2, '0');
+        var id = book.id + '-' + no2;
+        lessons.push({
+          id: id,
+          bookId: book.id,
+          bookLabel: book.label,
+          bookName: book.name,
+          unit: unit.n,
+          unitTag: unit.tag || '',
+          no: l[0],
+          title: l[1],
+          author: l[2] || '',
+          note: l[3] || '',
+          selfRead: !!l[4],
+          url: SITES[id] || (PUBLISHED.indexOf(id) > -1 ? './sites/' + id + '/index.html' : ''),
+          hay: (l[1] + ' ' + (l[2] || '') + ' ' + (l[3] || '') + ' ' + book.label + ' 第' + l[0] + '课').toLowerCase()
+        });
+      });
+    });
+  });
+
+  var state = { book: 'all', unit: 'all', lesson: 'all', status: 'all', text: '' };
+
+  var $ = function (s, r) { return (r || document).querySelector(s); };
+  var $$ = function (s, r) { return Array.prototype.slice.call((r || document).querySelectorAll(s)); };
+
+  /* ---------- 顶部统计 ---------- */
+  var liveCount = lessons.filter(function (l) { return l.url; }).length;
+  $('#statTotal').textContent = lessons.length;
+  $('#statLive').textContent = liveCount;
+  $('#progressNum').innerHTML = liveCount + '<small>/ ' + lessons.length + ' 课</small>';
+  $('#progressFoot').textContent = liveCount === 0
+    ? '分站尚未接入。在 data.js 的 published 里加入课文 id（如 "7a-01"），对应卡片会自动变为「进入分站」。'
+    : '已接入 ' + liveCount + ' 个课文分站，其余课文的占位入口保持锁定状态。';
+
+  var bars = DATA.books.map(function (book) {
+    var ls = lessons.filter(function (l) { return l.bookId === book.id; });
+    var live = ls.filter(function (l) { return l.url; }).length;
+    return { book: book, total: ls.length, live: live };
+  });
+  $('#progressBars').innerHTML = bars.map(function (b) {
+    var pct = b.total ? Math.round(b.live / b.total * 100) : 0;
+    return '<div class="pbar"><span>' + b.book.label + '</span>' +
+      '<span class="pbar-track"><span class="pbar-fill" style="width:' + pct + '%"></span></span>' +
+      '<span class="pbar-count">' + b.live + '/' + b.total + '</span></div>';
+  }).join('');
+
+  /* ---------- 筛选器：册 ---------- */
+  var bookChips = [{ id: 'all', label: '全部' }].concat(DATA.books.map(function (b) {
+    return { id: b.id, label: b.label, count: lessons.filter(function (l) { return l.bookId === b.id; }).length };
+  }));
+  $('#bookChips').innerHTML = bookChips.map(function (b) {
+    var c = b.id === 'all' ? '<span class="c">' + lessons.length + '</span>' : '<span class="c">' + b.count + '</span>';
+    return '<button type="button" class="chip" data-book="' + b.id + '" aria-pressed="' + (b.id === 'all') + '">' + b.label + c + '</button>';
+  }).join('');
+
+  /* ---------- 筛选器：单元 / 课次（随册联动） ---------- */
+  var unitSel = $('#unitSel');
+  var lessonSel = $('#lessonSel');
+
+  function refreshSelects() {
+    var pool = state.book === 'all' ? lessons : lessons.filter(function (l) { return l.bookId === state.book; });
+
+    var units = [];
+    pool.forEach(function (l) { if (units.indexOf(l.unit) < 0) units.push(l.unit); });
+    units.sort(function (a, b) { return a - b; });
+    if (state.unit !== 'all' && units.indexOf(Number(state.unit)) < 0) state.unit = 'all';
+
+    unitSel.innerHTML = '<option value="all">全部单元</option>' + units.map(function (u) {
+      var n = pool.filter(function (l) { return l.unit === u; }).length;
+      return '<option value="' + u + '">第' + u + '单元（' + n + ' 课）</option>';
+    }).join('');
+    unitSel.value = state.unit;
+
+    var upool = state.unit === 'all' ? pool : pool.filter(function (l) { return l.unit === Number(state.unit); });
+
+    lessonSel.innerHTML = '<option value="all">全部课次</option>' + upool.map(function (l) {
+      var pre = state.book === 'all' ? l.bookLabel + ' · ' : '';
+      return '<option value="' + l.id + '">' + pre + '第' + l.no + '课 · ' + esc(l.title) + '</option>';
+    }).join('');
+
+    /* 选中的课次若不在当前池内，回落到「全部课次」 */
+    if (state.lesson !== 'all' && !upool.some(function (l) { return l.id === state.lesson; })) state.lesson = 'all';
+    lessonSel.value = state.lesson;
+  }
+
+  /* ---------- 渲染 ---------- */
+  function matched() {
+    return lessons.filter(function (l) {
+      if (state.book !== 'all' && l.bookId !== state.book) return false;
+      if (state.unit !== 'all' && l.unit !== Number(state.unit)) return false;
+      if (state.lesson !== 'all' && l.id !== state.lesson) return false;
+      return true;
+    });
+  }
+
+  function esc(s) {
+    return String(s).replace(/[&<>"]/g, function (c) {
+      return ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c];
+    });
+  }
+
+  function render() {
+    var list = matched();
+    if (state.status === 'live') list = list.filter(function (l) { return l.url; });
+    if (state.status === 'pending') list = list.filter(function (l) { return !l.url; });
+    if (state.text) {
+      var q = state.text.toLowerCase().trim();
+      list = list.filter(function (l) { return l.hay.indexOf(q) > -1; });
+    }
+
+    var live = list.filter(function (l) { return l.url; }).length;
+    $('#resultMeta').innerHTML = '共 <strong>' + list.length + '</strong> 课' +
+      (list.length ? '　·　已上线 <strong>' + live + '</strong>　·　待建 ' + (list.length - live) : '');
+
+    var box = $('#resultList');
+    if (!list.length) {
+      box.innerHTML = '<div class="empty"><h3>这里还没有课文</h3>' +
+        '<p>当前筛选条件下没有匹配的条目。换个册次，或者清空搜索词再试。</p>' +
+        '<button type="button" id="emptyReset">清空全部筛选</button></div>';
+      var er = $('#emptyReset');
+      if (er) er.addEventListener('click', resetAll);
+      return;
+    }
+
+    var html = '';
+    DATA.books.forEach(function (book) {
+      var inBook = list.filter(function (l) { return l.bookId === book.id; });
+      if (!inBook.length) return;
+      html += '<article class="book-block">';
+      html += '<div class="book-head"><span class="book-tag">' + book.label + '</span>' +
+        '<span class="book-name">' + book.name + '</span>' +
+        '<span class="book-meta">已显示 ' + inBook.length + ' / ' + book.units.reduce(function (a, u) { return a + u.lessons.length; }, 0) + ' 课</span></div>';
+
+      book.units.forEach(function (unit) {
+        var inUnit = inBook.filter(function (l) { return l.unit === unit.n; });
+        if (!inUnit.length) return;
+        html += '<section class="unit"><div class="unit-head">' +
+          '<span class="unit-no">UNIT ' + String(unit.n).padStart(2, '0') + '</span>' +
+          '<span class="unit-rule"></span>' +
+          (unit.tag ? '<span class="unit-tag">' + esc(unit.tag) + '</span>' : '') +
+          '</div>';
+
+        inUnit.forEach(function (l) {
+          html += '<div class="lesson' + (l.url ? ' lesson-live' : '') + '">' +
+            '<span class="lesson-no">' + String(l.no).padStart(2, '0') + '</span>' +
+            '<div class="lesson-main"><div class="lesson-title">' + esc(l.title) + '</div>' +
+            '<div class="lesson-sub">' +
+            (l.author ? '<span class="au">' + esc(l.author) + '</span>' : '<span class="muted">作者待补</span>') +
+            (l.note ? '<span class="dot">·</span>' + esc(l.note) : '') +
+            '</div></div>' +
+            '<div class="tags">' +
+            (l.selfRead ? '<span class="tag tag-self">自读</span>' : '<span class="tag">教读</span>') +
+            '<span class="tag">' + l.bookLabel + ' · 第' + l.unit + '单元</span>' +
+            '</div>' +
+            '<div class="lesson-act">' +
+            (l.url
+              ? '<a class="go" href="' + esc(l.url) + '" target="_blank" rel="noopener">进入分站 <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4"><path d="M7 17 17 7M9 7h8v8"/></svg></a>'
+              : '<span class="off">待上线</span>') +
+            '</div></div>';
+        });
+        html += '</section>';
+      });
+      html += '</article>';
+    });
+    box.innerHTML = html;
+  }
+
+  function syncChips() {
+    $$('#bookChips .chip').forEach(function (c) {
+      c.setAttribute('aria-pressed', String(c.dataset.book === state.book));
+    });
+    var n = state.book !== 'all' || state.unit !== 'all' || state.lesson !== 'all' || state.text || state.status !== 'all';
+    $('#resetAll').style.visibility = n ? 'visible' : 'hidden';
+  }
+
+  function resetAll() {
+    state.book = 'all'; state.unit = 'all'; state.lesson = 'all'; state.text = ''; state.status = 'all';
+    $$('#statusGrp .chip').forEach(function (c) {
+      c.setAttribute('aria-pressed', String(c.dataset.status === 'all'));
+    });
+    $('#searchInput').value = '';
+    refreshSelects();
+    syncChips(); render();
+  }
+
+  /* ---------- 事件 ---------- */
+  $('#bookChips').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip');
+    if (!b) return;
+    state.book = b.dataset.book;
+    state.unit = 'all';
+    state.lesson = 'all';
+    refreshSelects(); syncChips(); render();
+  });
+
+  unitSel.addEventListener('change', function () {
+    state.unit = unitSel.value === 'all' ? 'all' : Number(unitSel.value);
+    refreshSelects(); syncChips(); render();
+  });
+
+  lessonSel.addEventListener('change', function () {
+    state.lesson = lessonSel.value;
+    var hit = null;
+    lessons.forEach(function (l) { if (l.id === state.lesson) hit = l; });
+    if (hit) { state.book = hit.bookId; state.unit = hit.unit; refreshSelects(); }
+    syncChips(); render();
+  });
+
+  $('#statusGrp').addEventListener('click', function (e) {
+    var b = e.target.closest('.chip');
+    if (!b) return;
+    state.status = b.dataset.status;
+    $$('#statusGrp .chip').forEach(function (c) {
+      c.setAttribute('aria-pressed', String(c.dataset.status === state.status));
+    });
+    syncChips(); render();
+  });
+
+  var t;
+  $('#searchInput').addEventListener('input', function (e) {
+    clearTimeout(t);
+    var v = e.target.value;
+    t = setTimeout(function () { state.text = v; syncChips(); render(); }, 140);
+  });
+
+  $('#resetAll').addEventListener('click', resetAll);
+
+  document.addEventListener('keydown', function (e) {
+    if (e.key === '/' && document.activeElement !== $('#searchInput')) {
+      e.preventDefault();
+      $('#searchInput').focus();
+    }
+    if (e.key === 'Escape' && document.activeElement === $('#searchInput')) {
+      $('#searchInput').value = ''; state.text = ''; syncChips(); render();
+    }
+  });
+
+  $('#jumpList').addEventListener('click', function (e) {
+    var link = e.target.closest('[data-jump]');
+    if (!link) return;
+    e.preventDefault();
+    var id = link.dataset.jump;
+    resetAll();
+    state.book = id; state.unit = 'all'; state.lesson = 'all';
+    refreshSelects(); syncChips(); render();
+    $('#catalog').scrollIntoView({ behavior: 'smooth', block: 'start' });
+  });
+
+  refreshSelects();
+  syncChips();
+  render();
+})();
+
+</script>
+</body>
+</html>
